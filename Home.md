@@ -3,4 +3,4 @@ Is a website for renting rooms for university students. The project came up as p
 
 # Deliveries
 * [Delivery 1](https://github.com/jacobozj/RooMe_Project/wiki/Delivery-1)
-* [Delivery 2](https://github.com/jacobozj/RooMe/wiki/Delivery-2)
+* [Delivery 2](https://github.com/jacobozj/RooMe_Project/wiki/Delivery-2)
