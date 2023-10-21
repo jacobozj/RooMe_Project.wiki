@@ -20,7 +20,7 @@ See the repository [here.](https://github.com/jacobozj/RooMe_Project)
 See the video [here.](https://eafit-my.sharepoint.com/:v:/g/personal/mamartin11_eafit_edu_co/ER5ISO5IedVMnWJ9BpyLNMcBFCWnrijLZA1BOaMDFI9qyA?e=epz6q9&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZyIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19)
 
 # 5. Project management
-See our project management board, [right here.](https://github.com/users/jacobozj/projects/2)
+See our project management board, [here.](https://github.com/users/jacobozj/projects/2)
 
 ## 5.1. Record weekly meeting
 * 4/09/2023: We divided the functions to each member of group, so everyone could start progamming in differents things. Also, we discuss about the design of the website. 
