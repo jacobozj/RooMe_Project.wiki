@@ -43,36 +43,36 @@ The grouping of components into packages and their connection through various in
 Within the relational database diagram, the following tables can be observed:
 
 User: Stores information about RooMe user’s registration. This table is composed of the following data:
-- ID: User identifier
-- Username: User's RooMe username
-- First_name: User's real first name
-- Last_name: User's real last name
-- Mail: User's email address
-- Password: Password for accessing RooMe
+* ID: User identifier
+* Username: User's RooMe username
+* First_name: User's real first name
+* Last_name: User's real last name
+* Mail: User's email address
+* Password: Password for accessing RooMe
 
 Client: Stores information about RooMe client’s registration. This table is composed of the following data:
-- User_ID: Foreign key that links the client to their respective user information
-- Rooms_reserved: Number of rooms reserved by the user
-- Reservation_active: Data indicating if there is an active reservation
+* User_ID: Foreign key that links the client to their respective user information
+* Rooms_reserved: Number of rooms reserved by the user
+* Reservation_active: Data indicating if there is an active reservation
 
 Host: Stores information about RooMe host’s registrations. This table is composed of the following data:
-- User_ID: Foreign key that links the host to their respective user information
-- Rooms_posted: Number of rooms posted by the host on RooMe
+* User_ID: Foreign key that links the host to their respective user information
+* Rooms_posted: Number of rooms posted by the host on RooMe
 
 Reservation: Stores information about RooMe reservations. This table is composed of the following data:
-- ID: Reservation identifier
-- Start: Reservation start date
-- End: Reservation end date
-- Room_ID: Foreign key linking the reservation to its respective room information
-- Client_User_ID: Foreign key linking the reservation to its respective client information
+* ID: Reservation identifier
+* Start: Reservation start date
+* End: Reservation end date
+* Room_ID: Foreign key linking the reservation to its respective room information
+* Client_User_ID: Foreign key linking the reservation to its respective client information
 
 Room: Stores information about RooMe room’s registration. This table is composed of the following data:
-- ID: Room identifier
-- Description: Room description
-- Price: Room price
-- Location: Room location
-- Reserved: Data indicating if the room is reserved
-- Host_User_ID: Foreign key linking the room to its respective host information
+* ID: Room identifier
+* Description: Room description
+* Price: Room price
+* Location: Room location
+* Reserved: Data indicating if the room is reserved
+* Host_User_ID: Foreign key linking the room to its respective host information
 
 # 2. Corporate Image
 ## Imagotype
@@ -102,6 +102,6 @@ See our backlog [here.](https://github.com/users/jacobozj/projects/2)
 * 16/10/23: Each member showed the final version of the requirements assigned. The team discussed if what they made for this sprint was the select at begining and all the team agree. So they, started to prepare for the pitch and have all ready for the delivery 3. 
 
 ## 5.3. Retrospective
-What should we continue to do (best practices)? We should continue defining task priorities to order the development of RooMe.
-What should we start doing (process improvements)? We should be more organized when making commits, as they encompass many changes, and smaller changes could be committed by various team members.
-What should we stop doing (process problems and bottlenecks)? We should stop starting to develop code without first reviewing the backlog priorities.
+* What should we continue to do (best practices)? We should continue defining task priorities to order the development of RooMe.
+* What should we start doing (process improvements)? We should be more organized when making commits, as they encompass many changes, and smaller changes could be committed by various team members.
+* What should we stop doing (process problems and bottlenecks)? We should stop starting to develop code without first reviewing the backlog priorities.
