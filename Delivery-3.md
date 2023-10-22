@@ -5,6 +5,7 @@
 
 ## 1.2. Component Diagram 
 ![Captura de pantalla 2023-10-21 181333](https://github.com/jacobozj/RooMe_Project/assets/141345035/f0c70545-386d-40bd-8a8b-a3516aad0a47)
+
 The presented component diagram shows the information architecture of the RooMe system. The diagram is composed of three main elements that relate to each other to model the software structure.
 
 Packages: The packages module is implemented with the aim of building a set of various component modules, representing their union for a specific purpose. Within the packages that make up the diagram, you can observe:
