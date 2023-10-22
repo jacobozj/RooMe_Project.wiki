@@ -75,15 +75,23 @@ Within the relational database diagram, the following tables can be observed:
 * Reserved: Data indicating if the room is reserved
 * Host_User_ID: Foreign key linking the room to its respective host information
 
+## 1.4. Navegation Map
+![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/d2d7760a-38ef-4ad1-98ef-7df5d177eade)
+
 # 2. Corporate Image
-## Imagotype
+## 2.1. Imagotype
 ![Captura de pantalla 2023-10-19 212234](https://github.com/jacobozj/RooMe_Project/assets/141345035/dae54b5c-c65a-48e3-a10e-dd3c377cb3ad)
 
-## Color palette
+## 2.2. Color palette
 ![Captura de pantalla 2023-10-21 181907](https://github.com/jacobozj/RooMe_Project/assets/141345035/8dbf2f01-569b-43ff-aaf9-349a8a8d19ea)
 
-## Slogan
+## 2.3. Slogan
 ![Captura de pantalla 2023-10-21 181941](https://github.com/jacobozj/RooMe_Project/assets/141345035/8c7158fb-0f18-486c-aa85-513b48e19128)
+
+## 2.4. Examples
+![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/ecafc837-ee23-410f-a9c6-f6df4630e8ca)
+![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/2e730a9b-4d95-4dd3-954f-1c7175fa26de)
+![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/22a5f268-c645-4c06-b1cd-62092565a097)
 
 # 3. Repository
 See the repository [here.](https://github.com/jacobozj/RooMe_Project)
