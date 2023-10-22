@@ -8,14 +8,14 @@
 
 The presented component diagram shows the information architecture of the RooMe system. The diagram is composed of three main elements that relate to each other to model the software structure.
 
-Packages: The packages module is implemented with the aim of building a set of various component modules, representing their union for a specific purpose. Within the packages that make up the diagram, you can observe:
+**Packages:** The packages module is implemented with the aim of building a set of various component modules, representing their union for a specific purpose. Within the packages that make up the diagram, you can observe:
 
 - Information register Package: Groups the components related to user registration in RooMe.	
 - Room register Package: Groups the components related to room registration in RooMe.
 - Reservation System Package: Groups the components related to the room reservation system provided by RooMe.
 - Database Server Package: Groups the components related to the database connected to RooMe.
 
-Components: The components represent the different modules that make up the core functionality of RooMe, and among these, we can find:
+**Components:** The components represent the different modules that make up the core functionality of RooMe, and among these, we can find:
 
 - Login: Entry registration that allows users to access RooMe's functionalities.
 - User: A person registered in RooMe who uses the services offered by the website.
@@ -26,7 +26,7 @@ Components: The components represent the different modules that make up the core
 - Payment: The process by which the client confirms their reservation by depositing money with the host.
 - Database: A program that stores all the data for RooMe. All components are related to the database because they send information to be stored here.
 
-Interfaces: They are used to represent communication between components through the sending and receiving of information. The presented interfaces are:
+**Interfaces:** They are used to represent communication between components through the sending and receiving of information. The presented interfaces are:
 
 - Login Information: An interface representing information sent from the user to RooMe's login component.
 - Host ID: An interface representing information sent from the host to RooMe's room management component.
@@ -43,7 +43,7 @@ The grouping of components into packages and their connection through various in
 
 Within the relational database diagram, the following tables can be observed:
 
-User: Stores information about RooMe user’s registration. This table is composed of the following data:
+**User:** Stores information about RooMe user’s registration. This table is composed of the following data:
 * ID: User identifier
 * Username: User's RooMe username
 * First_name: User's real first name
@@ -51,23 +51,23 @@ User: Stores information about RooMe user’s registration. This table is compos
 * Mail: User's email address
 * Password: Password for accessing RooMe
 
-Client: Stores information about RooMe client’s registration. This table is composed of the following data:
+**Client:** Stores information about RooMe client’s registration. This table is composed of the following data:
 * User_ID: Foreign key that links the client to their respective user information
 * Rooms_reserved: Number of rooms reserved by the user
 * Reservation_active: Data indicating if there is an active reservation
 
-Host: Stores information about RooMe host’s registrations. This table is composed of the following data:
+**Host:** Stores information about RooMe host’s registrations. This table is composed of the following data:
 * User_ID: Foreign key that links the host to their respective user information
 * Rooms_posted: Number of rooms posted by the host on RooMe
 
-Reservation: Stores information about RooMe reservations. This table is composed of the following data:
+**Reservation:** Stores information about RooMe reservations. This table is composed of the following data:
 * ID: Reservation identifier
 * Start: Reservation start date
 * End: Reservation end date
 * Room_ID: Foreign key linking the reservation to its respective room information
 * Client_User_ID: Foreign key linking the reservation to its respective client information
 
-Room: Stores information about RooMe room’s registration. This table is composed of the following data:
+**Room:** Stores information about RooMe room’s registration. This table is composed of the following data:
 * ID: Room identifier
 * Description: Room description
 * Price: Room price
