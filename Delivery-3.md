@@ -78,6 +78,9 @@ Within the relational database diagram, the following tables can be observed:
 ## 1.4. Navegation Map
 ![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/d2d7760a-38ef-4ad1-98ef-7df5d177eade)
 
+## 1.5. Class Diagram
+![CLASS DIAGRAM](https://github.com/jacobozj/RooMe_Project/assets/141345035/8b69ba03-538d-47c6-af82-309e60f09289)
+
 # 2. Corporate Image
 ## 2.1. Imagotype
 ![Captura de pantalla 2023-10-19 212234](https://github.com/jacobozj/RooMe_Project/assets/141345035/dae54b5c-c65a-48e3-a10e-dd3c377cb3ad)
