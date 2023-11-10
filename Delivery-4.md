@@ -37,7 +37,7 @@
 ![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/e6975f7f-c493-418e-aa37-c1f469dbe6c9)
 
 ## 3.4. Deployment View
-![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/6c7e4d7e-8a33-4882-a93b-3b795878fa38)
+![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/0fe39c67-79a5-45f0-b181-793da8eb0637)
 
 # 4. Usability analysis
 | Comment / Observation | Possible improvement action | Improvement implementation (Yes / No) |
