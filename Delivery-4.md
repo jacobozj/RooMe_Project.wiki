@@ -23,6 +23,7 @@
 | RM-FR020 | While the user is in a room page, the system shall provide the user with the ability to copy a direct link of the room selected. The link will redirect to the room description. | Yes
 
 # 2. Poster 
+![image](https://github.com/jacobozj/RooMe_Project/assets/141345035/170634d0-834e-49a8-a8b1-446f1e943fe0)
 
 # 3. System Design
 
@@ -62,6 +63,9 @@ Watch the video [here.](https://eafit-my.sharepoint.com/:v:/g/personal/mamartin1
 See the backlog [here.](https://github.com/users/jacobozj/projects/2)
 
 # 8.2 Weekly meetings
+* 23/10/23: We divide the requirements missing for the last sprint
+* 30/10/23: All team members shared the final version of the page with the requirements designated in the last meeting. We also discussed about little improvements we could do.
+* 6/10/23: We made little changes we talked the meeting before and we concluded the project. We reviewed the backlog to see if we fulfill with all the requirements but we decided not to make them because it will take too much time. Finally, check function of the page, after confirming that all is working good, we finish the project.
 
 # 8.3. Retropesctive
 * What should we continue to do (best practices)? We should continue with the way we divide work, as it is very efficient and allows us to complete several tasks simultaneously.
